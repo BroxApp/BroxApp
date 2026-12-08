@@ -6,8 +6,6 @@
 
 ### Software Development & Technology Solutions
 
-**The Past Shaped Us. The Future Is Ours.**
-
 ELXIV Systems is a software development and technology solutions company focused on building practical, reliable, and scalable digital products.
 
 We combine modern technologies, creative problem-solving, and a commitment to continuous improvement to transform ideas into meaningful software solutions.
