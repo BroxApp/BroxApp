@@ -14,12 +14,12 @@ Our work spans web and mobile applications, backend systems, business software, 
 
 ### Our Services
 
-- **Web Development** — Modern, responsive, and scalable web applications.
-- **Mobile App Development** — Building mobile experiences for everyday needs and business operations.
-- **Backend & API Development** — Secure backend architectures, APIs, and system integrations.
-- **Business Software Solutions** — Custom software designed to simplify and improve business workflows.
-- **AI-Powered Applications** — Integrating AI capabilities into applications using modern AI technologies and APIs.
-- **Automation Solutions** — Streamlining repetitive tasks and improving operational efficiency.
+- **Web Development:** Modern, responsive, and scalable web applications.
+- **Mobile App Development:** Building mobile experiences for everyday needs and business operations.
+- **Backend & API Development:** Secure backend architectures, APIs, and system integrations.
+- **Business Software Solutions:** Custom software designed to simplify and improve business workflows.
+- **AI-Powered Applications:** Integrating AI capabilities into applications using modern AI technologies and APIs.
+- **Automation Solutions:** Streamlining repetitive tasks and improving operational efficiency.
 
 ### Technologies & Tools
 
